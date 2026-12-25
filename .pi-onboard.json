@@ -1,0 +1,16 @@
+{
+  "app_name": "Flux π",
+  "app_slug": "fluxpi",
+  "github_repo": "https://github.com/rajbhark07-hub/FluxPi",
+  "scoped_git_remote": "https://rajbhark07-hub@github.com/rajbhark07-hub/FluxPi.git",
+  "testnet_app_id": null,
+  "mainnet_app_id": "6b2e433d3e3538cdca954f27",
+  "slug": "flux-hwgs",
+  "developers_url": "https://developers.minepi.com/devconsole/my-apps/6b2e433d3e3538cdca954f27",
+  "settings_url": "https://developers.minepi.com/devconsole/my-apps/6b2e433d3e3538cdca954f27/settings",
+  "wallet_setup_url": "https://developers.minepi.com/devconsole/my-apps/6b2e433d3e3538cdca954f27/settings#app-wallets",
+  "listing_url": "https://developers.minepi.com/devconsole/my-apps/6b2e433d3e3538cdca954f27/listing",
+  "app_logo_url": "https://developer-assets.minepi.com/store/thirdpartyapp/6b2e433d3e3538cdca954f27/remote_app_logo/66058fed6efb02ab982ade96eb7d5f9d.jpg",
+  "frontend_url": null,
+  "pi_url": null
+}
