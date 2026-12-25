@@ -1,7 +1,7 @@
 // Pi Network SDK v2 Wrapper + Server-Verified U2A Payments for Flux π
 
 const GRANTS_STORAGE_KEY = 'flux_pi_grants_v1';
-export const SHARE_URL = 'https://fluxpi.pinet.com';
+export const SHARE_URL = 'https://flux9675.pinet.com';
 
 let initialized = false;
 let currentUser = null;

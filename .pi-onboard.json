@@ -11,6 +11,7 @@
   "wallet_setup_url": "https://developers.minepi.com/devconsole/my-apps/6b2e433d3e3538cdca954f27/settings#app-wallets",
   "listing_url": "https://developers.minepi.com/devconsole/my-apps/6b2e433d3e3538cdca954f27/listing",
   "app_logo_url": "https://developer-assets.minepi.com/store/thirdpartyapp/6b2e433d3e3538cdca954f27/remote_app_logo/66058fed6efb02ab982ade96eb7d5f9d.jpg",
-  "frontend_url": null,
-  "pi_url": null
+  "frontend_url": "https://flux-pi-rosy.vercel.app",
+  "pinet_subdomain": "flux9675",
+  "pi_url": "https://flux9675.pinet.com"
 }
